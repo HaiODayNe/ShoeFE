@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/btl/src/modify.css" />
+    <link
+      rel="stylesheet"
+      href="../node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="../src/Checkout.css" />
+  </head>
+  <body>
+    <section></section>
+    <section>
+      <div className="container ">
+        <div>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="150"
+            height="150"
+            fill="currentColor"
+            class="bi bi-check2-circle"
+            viewBox="0 0 16 16"
+          >
+            <path
+              d="M2.5 8a5.5 5.5 0 0 1 8.25-4.764.5.5 0 0 0 .5-.866A6.5 6.5 0 1 0 14.5 8a.5.5 0 0 0-1 0 5.5 5.5 0 1 1-11 0"
+            />
+            <path
+              d="M15.354 3.354a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0z"
+            />
+          </svg>
+        </div>
+        <div></div>
+        <div
+          className="row d-flex gap-3 align-items-start justify-content-between"
+        >
+          <div className="col-lg-7 col-12 ">
+            <form action="" id="customerInfo">
+              <div className="Customer">
+                <h2>Thông tin người nhận</h2>
+                <div className=" customerInfo">
+                  <div className="d-grid mb-4 mt-4">
+                    <label htmlFor="">Tên người nhận</label>
+                    <input
+                      type="text"
+                      name="customerName"
+                      id="customerName"
+                      onClick="{handlerPayoutInfo}"
+                    />
+                    <span class="ps-2 form-message"></span>
+                  </div>
+                  <div className="d-grid  mb-4 mt-4">
+                    <label htmlFor="">Số điện thoại</label>
+                    <input
+                      type="text"
+                      name="customerPhone"
+                      id="customerPhone"
+                      onClick="{handlerPayoutInfo}"
+                    />
+                    <span class="ps-2 form-message"></span>
+                  </div>
+                  <div className="d-grid  mb-3 mt-4">
+                    <label htmlFor="">Địa chỉ</label>
+                    <input
+                      type="text"
+                      name="customerAddress"
+                      id="customerAddress"
+                      onClick="{handlerPayoutInfo}"
+                    />
+                    <span class="ps-2 form-message"></span>
+                  </div>
+                </div>
+              </div>
+            </form>
+          </div>
+          <div className="col-lg-4 col-12 OrderSummary ">
+            <h1>Sản phẩm</h1>
+            <hr />
+
+            <hr />
+            <div className="d-flex justify-content-between price">
+              <h4>Tổng tiền</h4>
+              <h3>${totalPrice}</h3>
+            </div>
+            <div className="d-flex justify-content-between price">
+              <h4>Giảm giá</h4>
+              <h3>${Math.ceil(totalPrice * (discount / 100))}</h3>
+            </div>
+            <hr />
+            <div className="d-flex justify-content-between price">
+              <h4>Còn lại</h4>
+              <h3>${checkoutTotal}</h3>
+            </div>
+            <div className="d-flex justify-content-between price">
+              <h4>Thuế GTGT</h4>
+              <h3>${Math.ceil(checkoutTotal * 0.08)}</h3>
+            </div>
+            <hr />
+            <div className="d-flex justify-content-between price">
+              <h4>Cần thanh toán</h4>
+              <h3>${checkoutTotal + Math.ceil(checkoutTotal * 0.08)}</h3>
+            </div>
+            <div className="d-grid gap-2 col-12 mx-auto mt-2">
+              <button className="btn confirmOrderButton" type="button">
+                Xác nhận đơn
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+  <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</html>

@@ -1,0 +1,84 @@
+@font-face {
+    font-family: HelveticaRegular;
+    src: url(../public/font/helvetica-neue-regular.ttf);
+}
+
+@font-face {
+    font-family: HelveticaBold;
+    src: url(../public/font/helvetica-neue-bold.ttf);
+}
+
+@font-face {
+    font-family: HelveticaItalic;
+    src: url(../public/font/helvetica-neue-italic.ttf);
+}
+
+@font-face {
+    font-family: HelveticaLight;
+    src: url(../public/font/helvetica-neue-light.ttf);
+}
+
+@font-face {
+    font-family: HelveticaMedium;
+    src: url(../public/font/helvetica-neue-medium.ttf);
+}
+
+.OrderSummary,.Customer,.pay,.payMethod {
+    border: 1px solid #929292;
+    padding: 30px;
+    border-radius: 10px;
+
+}
+.OrderSummary>h1, .Customer>h1 ,.pay>h1{
+    font-family: HelveticaMedium;
+        font-size: 20px;
+        color: #4E4E4E;
+}
+.product>div{
+    width: 70px;height: 70px;overflow: hidden;
+    border-radius: 5px;
+}
+.productInfo>h2{
+    font-family: HelveticaMedium;
+        font-size: 24px;
+        color: #4E4E4E;
+}
+.productInfo>h3 {
+    font-family: HelveticaItalic;
+    font-size: 13px;
+    color: #4E4E4E;
+}
+.price>h4{
+    font-family: HelveticaLight;
+     font-size: 15px;
+    color: #4E4E4E;
+}
+.price>h3 {
+    font-family: HelveticaBold;
+    font-size: 20px;
+    color: #4E4E4E;
+}
+.btn{
+    background-color: #730000;
+        font-family: HelveticaLight;
+        color: #FFFFFF;
+}
+.customerInfo label, .pay label{
+    font-family: HelveticaBold;
+        font-size: 14px;
+        color: #4E4E4E;
+}
+.customerInfo input,.pay input{
+    border-radius: 5px;
+    border: 1px solid #929292;
+    height: 35px;
+}
+.payMethod,.cardinfo{
+    max-width: 32%;
+}
+.pay h2{
+    font-family: HelveticaLight;
+        font-size: 12px;
+        color: #4E4E4E;
+     
+}
